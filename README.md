@@ -32,5 +32,4 @@ Message: Excellent!
 | 50   | F, not passed | F, not passed      |
 | 51   | E, passed     | E, passed          |
 | 91   | A, passed     | A, passed          |
-| 100  | A, passed     | A, passed          |  
-```
+| 100  | A, passed     | A, passed          |
